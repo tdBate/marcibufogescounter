@@ -1,0 +1,12 @@
+{
+  "name": "master",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client && node server/server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
